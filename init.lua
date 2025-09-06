@@ -30,8 +30,9 @@ require('lazy').setup({
   require 'plugins.mini',
   require 'plugins.treesitter',
   require 'plugins.vim-tmux-navigator',
-  require 'kickstart.plugins.debug',
-  require 'kickstart.plugins.neo-tree',
+  require 'plugins.harpoon',
+  require 'plugins.yazi',
+  require 'plugins.debug',
 }, {
   ui = {
     -- If you are using a Nerd Font: set icons to an empty table which will use the

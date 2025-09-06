@@ -28,7 +28,7 @@ return {
       diagnostics.checkmake,
       formatting.prettier.with { filetypes = { 'python', 'html', 'json', 'yaml', 'markdown' } },
       formatting.stylua,
-      formatting.shfmt.with { args = { '-i', '4' } },
+      formatting.shfmt.with { args = { '-i', '2' } },
       formatting.terraform_fmt,
       require('none-ls.formatting.ruff').with { extra_args = { '--extend-select', 'I' } },
       require 'none-ls.formatting.ruff_format',
@@ -36,7 +36,7 @@ return {
 
     local augroup = vim.api.nvim_create_augroup('LspFormatting', {})
     null_ls.setup {
-      -- debug = true, -- Enable debug mode. Inspect logs with :NullLsLog.
+      debug = true, -- Enable debug mode. Inspect logs with :NullLsLog.
       sources = sources,
       -- you can reuse a shared lspconfig on_attach callback here
       on_attach = function(client, bufnr)
